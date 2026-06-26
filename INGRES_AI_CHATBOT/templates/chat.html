@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AI Assistant</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="main-layout">
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <h2>🧠 Chat History</h2>
+    <div id="history-list" class="history-list"></div>
+    <button class="clear-btn" onclick="clearChatBox()">🧹 Clear Screen</button>
+  </div>
+
+  <!-- Chat Area -->
+  <div class="chat-container">
+    <div class="top-bar">
+      <div>
+        <h2>🤖 AI Assistant</h2>
+        <p>Welcome, {{name}}</p>
+      </div>
+      <a class="btn small" href="/logout">Logout</a>
+    </div>
+
+    <div id="chat-box" class="chat-box">
+      <div class="bot-msg msg">
+        Hi 👋 I'm your AI assistant. Ask me anything.
+      </div>
+    </div>
+
+    <div class="input-area">
+      <input id="user-input" type="text" placeholder="Message..." />
+      <button id="send-btn">Send</button>
+      <button onclick="startVoice()">🎤</button>
+    </div>
+  </div>
+
+</div>
+
+<script src="/static/chat.js"></script>
+</body>
+</html>
